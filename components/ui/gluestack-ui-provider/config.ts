@@ -308,7 +308,5 @@ export const config = {
     "--color-indicator-info": "161 199 245",
     "--color-indicator-error": "232 70 69",
   }),
-  custom: vars({
-    "--color-background-card": "pink",
-  }),
+  custom: vars({}),
 };
